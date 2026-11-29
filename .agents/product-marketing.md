@@ -1,9 +1,10 @@
-# Product Marketing Context: David Papa / Der Kilo-Pakt
+# Product Marketing Context: Minus Eins / Der Kilo-Pakt
 
 Stand: November 2026. Grundlage für Texte, Landingpages und Werbung.
 
 ## Angebot
 
+- Marke (Vorschlag, noch nicht final): Minus Eins. Alternativen: Kilo-Pakt, Waagemut. Coach: David Papa.
 - Name: Der Kilo-Pakt. Persönliches 1:1-Abnehmcoaching bis zum Zielgewicht, online und vor Ort in Düsseldorf.
 - Preis: 50 € pro verlorenem Kilo. Keine Grundgebühr, keine Mindestlaufzeit. Obergrenze: (Startgewicht − Zielgewicht) × 50 €.
 - Abrechnung (Vorschlag, mit David zu bestätigen): monatlich, Grundlage ist das letzte gemeinsame Wiegen, nur neue Tiefstwerte, ganze Kilos.
@@ -11,6 +12,8 @@ Stand: November 2026. Grundlage für Texte, Landingpages und Werbung.
 - Methode und Claim: Körper. Kopf. Konsequenz.
 - Call-to-Action: kostenloses Erstgespräch, 20 bis 30 Minuten, per Telefon, Video oder vor Ort.
 - Knappheit: höchstens 4 neue Klienten pro Woche (mit David zu bestätigen).
+- Garantien mit Namen (Hormozi: Risikoumkehr benennen): Erst Kilos, dann Geld. Preisdeckel. Jojo-Schutz (kein Kilo zweimal bezahlt). Null-Risiko-Start (keine Grundgebühr, keine Mindestlaufzeit).
+- Boni (Vorschlag, nur anbieten, wenn David sie liefert): 15-Minuten-Workouts, Unterwegs-Guide, Heißhunger-Notfallplan, drei Monate Halten nach dem Ziel.
 
 ## Zielgruppe
 
@@ -34,7 +37,8 @@ Stand: November 2026. Grundlage für Texte, Landingpages und Werbung.
 
 - Plakat-Look: weißer Grund, Druckschwarz (#141210) und Rot (#C8102E) als große Farbflächen. Roter Einstieg, schwarze Blöcke, rotes Abschluss-Band.
 - Bewusst kein dunkles App-Design mit kleinen Leuchtakzenten, weil das nach „KI-Fitness“ aussieht.
-- Logo: rotes Feld mit weißem „−1“ (jedes Kilo zählt), daneben „David Papa“.
+- Logo: rotes Feld mit weißem „−1“ (jedes Kilo zählt), daneben der Markenname.
+- Schrift-Rollen: Überschriften, Fließtext, Bedienelemente. Standard „Plakat“ (League Gothic, Newsreader, Archivo); Alternativen „Werkstatt“ (Zilla Slab, Archivo) und „Magazin“ (Bodoni Moda, Schibsted Grotesk).
 
 ## Tonalität
 

@@ -1,4 +1,4 @@
-# Website David Papa – Der Kilo-Pakt
+# Minus Eins – Der Kilo-Pakt (Website von David Papa)
 
 Statische Website aus HTML, CSS und JavaScript. Es gibt keinen Build-Schritt und keine Abhängigkeiten. Du lädst die Dateien einfach auf einen Webspace hoch.
 
@@ -6,9 +6,9 @@ Statische Website aus HTML, CSS und JavaScript. Es gibt keinen Build-Schritt und
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite: Quittung im Hero, Problem, Traumergebnis, Davids Geschichte, Methode (Körper, Kopf, Konsequenz), Ziel-Rechner, Ergebnisse, Ablauf, Fragen, Call-to-Action |
+| `index.html` | Startseite: Quittung im Hero, Problem, Traumergebnis, Davids Geschichte, Methode (Körper, Kopf, Konsequenz), Ziel-Rechner, Garantien, Ergebnisse, Ablauf, Fragen, Call-to-Action |
 | `ueber-mich.html` | Davids Geschichte, Vorher-nachher-Regler, was er mitbringt und was nicht |
-| `angebot.html` | Der Kilo-Pakt im Detail: Leistungen, für wen, Abrechnungsregeln mit Beispiel, Vergleich, Pflichten, Ziel-Rechner, alle Fragen |
+| `angebot.html` | Der Kilo-Pakt im Detail: Leistungen, für wen, Abrechnungsregeln mit Beispiel, Vergleich, Pflichten, Boni (Vorschlag), Ziel-Rechner, alle Fragen |
 | `erfolge.html` | Ergebnisse aus der Familie, Kundenstimmen-Karussell, Vorher-nachher-Regler |
 | `kontakt.html` | Erstgespräch: Kalender, Uhrzeit, Gesprächsart, kurzes Formular |
 | `impressum.html`, `datenschutz.html` | Rechtliches, noch mit Platzhaltern |
@@ -22,7 +22,7 @@ Alles Wichtige steht in `assets/js/config.js`:
 - `formularEndpunkt`: Adresse des Formular-Dienstes. Solange das Feld leer ist, läuft das Formular im Vorschau-Modus und verschickt nichts.
 - `uhrzeiten`, `freieTage`, `tageVoraus`: was der Buchungskalender anbietet.
 
-Farben stehen oben in `assets/css/style.css` im Block `:root`. Alle Farben der Seite laufen über diese Variablen, du musst sie also nur dort ändern.
+Farben und Schriften stehen oben in `assets/css/style.css` im Block `:root`. Alle Farben und Schriften der Seite laufen über diese Variablen, du musst sie also nur dort ändern.
 
 ## Vor dem Livegang
 
@@ -54,6 +54,6 @@ python3 -m http.server 8000
 
 ## Technik
 
-- Schrift: Archivo (SIL Open Font License, siehe `assets/fonts/OFL.txt`), lokal eingebunden. Die Seite stellt keine Verbindung zu Google her.
+- Schriften: League Gothic (Überschriften), Newsreader (Fließtext) und Archivo (Buttons, Formulare, Zahlen). Alle stehen unter der SIL Open Font License (Lizenztexte in `assets/fonts/`) und sind lokal eingebunden. Die Seite stellt keine Verbindung zu Google her.
 - Keine Cookies, kein Tracking.
 - Getestet auf 1440 und 375 Pixel Breite, ohne Konsolenfehler, mit automatischem Barrierefreiheits-Check (axe-core, WCAG 2.1 AA).
