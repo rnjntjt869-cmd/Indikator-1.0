@@ -14,8 +14,8 @@ Stand: November 2026. Grundlage für Texte, Landingpages und Werbung.
 
 ## Zielgruppe
 
-- Menschen mit 20 Kilo und mehr Übergewicht, oft verzweifelt, haben schon vieles probiert: Keto, Paleo, kaum oder gar nichts essen, Sport bis zum Umfallen.
-- Tendenz eher Frauen, noch nicht festgelegt.
+- Menschentyp „Macher“: Leute, die ihr Leben selbst in die Hand nehmen und etwas verändern wollen. Kein Fokus auf ein Geschlecht.
+- Ziel: 20 Kilo und mehr. Haben oft schon vieles probiert (Keto, Paleo, kaum oder gar nichts essen, Sport bis zum Umfallen), meist allein und ohne Begleitung.
 - Traumergebnis in Kundensprache: nackt besser aussehen, richtig geil aussehen, sexy sein, sich geil anziehen können.
 
 ## Positionierung
@@ -29,6 +29,12 @@ Stand: November 2026. Grundlage für Texte, Landingpages und Werbung.
 - Pina (Schwiegermutter): etwa 6 kg in 4 Wochen.
 - Davide (Cousin): 6 bis 8 kg in 4 bis 8 Wochen. Auf der Seite steht vorsichtig „6 kg in 8 Wochen“; genaue Zahl noch erfragen.
 - Fotos und Zitate fehlen noch. Alle drei sind laut David einverstanden, schriftliche Einwilligung einholen.
+
+## Design
+
+- Plakat-Look: weißer Grund, Druckschwarz (#141210) und Rot (#C8102E) als große Farbflächen. Roter Einstieg, schwarze Blöcke, rotes Abschluss-Band.
+- Bewusst kein dunkles App-Design mit kleinen Leuchtakzenten, weil das nach „KI-Fitness“ aussieht.
+- Logo: rotes Feld mit weißem „−1“ (jedes Kilo zählt), daneben „David Papa“.
 
 ## Tonalität
 
@@ -44,5 +50,4 @@ Stand: November 2026. Grundlage für Texte, Landingpages und Werbung.
 ## Offen
 
 - Davids eigene Kilozahl, Fotos, Zitate, Kontaktdaten, Domain, Formular-Dienst, Impressum.
-- Zielgruppe schärfen. Bei Fokus auf Frauen eventuell eine hellere Design-Variante.
 - Später: eigene Landingpage für Werbung mit Quiz oder PDF als Lead-Magnet.
