@@ -22,6 +22,8 @@ Alles Wichtige steht in `assets/js/config.js`:
 - `formularEndpunkt`: Adresse des Formular-Dienstes. Solange das Feld leer ist, läuft das Formular im Vorschau-Modus und verschickt nichts.
 - `uhrzeiten`, `freieTage`, `tageVoraus`: was der Buchungskalender anbietet.
 
+Farben stehen oben in `assets/css/style.css` im Block `:root`. Alle Farben der Seite laufen über diese Variablen, du musst sie also nur dort ändern.
+
 ## Vor dem Livegang
 
 - [ ] Rosa markierte Platzhalter ersetzen: Fotos, Zitate, eigene Kilozahl, Kontaktdaten (Suche nach `ph`).
